@@ -14,6 +14,7 @@ public class HomeController {
             <body>
                 <button style="background-color: green; color: white; padding: 10px 20px;">Yes</button>
                 <button style="background-color: red; color: white; padding: 10px 20px;">No</button>
+                <button style="background-color: yellow; color: red; padding: 100px 200px;">Hello</button>
             </body>
             </html>
             """;
